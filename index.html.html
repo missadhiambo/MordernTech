@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModernTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">Modern<span>Tech</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+            🏠
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn" aria-label="Switch to dark mode">
+            🌛
+        </button>
+    </nav>
+</header>
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MODERNTECH</p>
+            <h1>Building Digital Experiences That Matter.</h1>
+            <p>We create beautiful, responsive and modern websites that help businesses grow in the digital world.</p>
+            <a href="#projects" class="primary-btn">Explore Our Work</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900" alt="Computer workspace for web development">
+        </div>
+    </section>
+    <section class="about section" id="about">
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2>About ModernTech</h2>
+        <p class="section-description">ModernTech is a digital development concept focused on creating useful, accessible and responsive websites. Our goal is to make technology work for everyone.</p>
+    </section>
+    <section class="services section" id="services">
+        <p class="eyebrow">WHAT WE DO</p>
+        <h2>Our Services</h2>
+        <div class="card-container">
+            <article class="card">
+                <div class="card-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>Building functional websites using modern technologies.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon">🎨</div>
+                <h3>Web Design</h3>
+                <p>Creating attractive and user-friendly website layouts.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon">📱</div>
+                <h3>Responsive Design</h3>
+                <p>Making websites work across phones, tablets and computers.</p>
+            </article>
+        </div>
+    </section>
+    <section class="projects section" id="projects">
+        <p class="eyebrow">OUR PORTFOLIO</p>
+        <h2>Featured Projects</h2>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Websites</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+            <button class="filter-btn" data-filter="app">Applications</button>
+        </div>
+        <div class="project-container">
+            <article class="project-card" data-category="web">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700" alt="Business website project">
+                <div class="project-info">
+                    <h3>Business Website</h3>
+                    <p>A modern business website concept.</p>
+                </div>
+            </article>
+            <article class="project-card" data-category="design">
+                <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=700" alt="Creative design project">
+                <div class="project-info">
+                    <h3>Creative Design</h3>
+                    <p>A creative digital design concept.</p>
+                    </div>
+            </article>
+            <article class="project-card" data-category="app">
+                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=700" alt="Mobile application project">
+                <div class="project-info">
+                    <h3>Mobile Application</h3>
+                    <p>A mobile application interface concept.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="contact section" id="contact">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your full name" required>
+            <input type="email" id="email" placeholder="Your email address" required>
+            <textarea id="message" placeholder="Your message..." required></textarea>
+            <button type="submit" class="primary-btn">Send Message</button>
+            <p id="formMessage" aria-live="polite"></p>
+        </form>
+    </section>
+</main>
+<footer>
+    <p>© 2026 ModernTech. Built with HTML, CSS, and JavaScript.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
